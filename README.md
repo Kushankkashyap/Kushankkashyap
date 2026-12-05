@@ -18,10 +18,10 @@ I turn business questions into clear, evidence-backed analysis using **SQL Serve
 
 ## About
 
-- 3+ years of experience across **US Healthcare RCM, reporting, analytics and business analysis**
+- 4+ years of overall professional experience, including **2.5+ years in US Healthcare RCM, BI and reporting**
 - Focused on SQL-based analysis, data validation, KPI development and Power BI reporting
 - Experienced in translating business questions into measurable metrics and decision-support dashboards
-- Building analytical skills with **Python, Pandas and NumPy**
+- Since December 2024, focused on structured upskilling and independent analytics projects while strengthening practical skills in **Python, Pandas and NumPy**
 - B.Com (Finance), University of Delhi
 - Portfolio case studies across healthcare, e-commerce, SaaS, HR and insurance
 
