@@ -60,7 +60,7 @@ A healthcare analytics case study covering claim status, denial patterns, AR agi
 **Business focus:** identify denial drivers, monitor aged receivables and prioritize operational follow-up.
 
 <p align="center">
-  <a href="https://github.com/Kushankkashyap/RCM-PowerBI-Dashboard"><img src="https://raw.githubusercontent.com/Kushankkashyap/RCM-PowerBI-Dashboard/main/01_Executive_Overview.png" alt="US Healthcare RCM executive dashboard preview" width="88%"></a>
+  <a href="https://github.com/Kushankkashyap/RCM-PowerBI-Dashboard"><img src="https://raw.githubusercontent.com/Kushankkashyap/RCM-PowerBI-Dashboard/main/screenshots/01_Executive_Overview.png" alt="US Healthcare RCM executive dashboard preview" width="88%"></a>
 </p>
 <p align="center"><sub>Healthcare RCM · Executive overview · Click the image to open the project.</sub></p>
 
