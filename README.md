@@ -20,12 +20,12 @@
 
 I'm an analytics and business-facing professional with **4+ years of overall professional experience**, including **2.5+ years working in US Healthcare RCM, BI and reporting**.
 
-I enjoy connecting business processes with data: understanding the question, checking data quality, defining meaningful metrics, analysing patterns, and communicating findings through dashboards and concise explanations.
+I enjoy connecting business processes with data: understanding the question, checking data quality, defining meaningful metrics, analyzing patterns, and communicating findings through dashboards and concise explanations.
 
 - **Business domain:** US Healthcare Revenue Cycle Management (RCM), claims, denials, payments, collections and accounts receivable.
-- **Analytics workflow:** data profiling, SQL analysis, validation, reconciliation, KPI development, data modelling and dashboard reporting.
+- **Analytics workflow:** data profiling, SQL analysis, validation, reconciliation, KPI development, data modeling and dashboard reporting.
 - **Technical focus:** SQL Server / T-SQL, Power BI / DAX, Python / Pandas, Excel and Snowflake.
-- **Education:** B.Com (Finance), University of Delhi.
+- **Education & learning:** B.Com (Finance), University of Delhi · McKinsey Forward Program (Dec 2026) · Microsoft Business Analyst Certificate (Dec 2024).
 
 ## Core Skills
 
@@ -33,10 +33,10 @@ I enjoy connecting business processes with data: understanding the question, che
 |---|---|
 | SQL & querying | SQL Server, T-SQL, MySQL, joins, CTEs, subqueries, aggregations and window functions |
 | Business intelligence | Power BI, DAX, Power Query, data modelling, KPI dashboards and Excel |
-| Python analytics | Python, Pandas, NumPy, Jupyter Notebook and exploratory data analysis |
+| Python analytics | Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook and exploratory data analysis |
 | Data platforms | Microsoft SQL Server, SSMS and Snowflake |
 | Data engineering foundations | ETL / ELT concepts, staging, analytical views, data validation and reconciliation |
-| Data modelling | ERD, relational modelling, star schema, fact and dimension tables, primary keys, foreign keys and grain |
+| Data modeling | ERD, relational modeling, star schema, fact and dimension tables, primary keys, foreign keys and grain |
 | Business analysis | Requirement understanding, stakeholder communication, process analysis, KPI definition and root-cause analysis |
 | Domain knowledge | US Healthcare RCM, claims lifecycle, payer adjudication, denials, remittances, appeals, collections and AR aging |
 
@@ -53,12 +53,12 @@ An end-to-end synthetic healthcare analytics project following the revenue cycle
 **Project highlights**
 - Structured **33 business tables** across dimensions, facts and a bridge table, representing **4.25M+ synthetic records**.
 - Built Python notebooks for dataset exploration, cleaning, validation, EDA and KPI analysis.
-- Developed SQL Server DDL, data-loading scripts, relational constraints and analytical queries; runtime evidence is documented.
+- Runtime-verified SQL Server 2022 pipeline (33 tables, 80 FKs, 4.25M rows loaded, Q19–Q21 zero mismatches; 21/67 nonclustered indexes built).
 - Created Snowflake RAW, STAGING and ANALYTICS SQL layers.
 - Documented the ERD, data dictionary, KPI definitions, methodology and validation evidence.
 - Designed a four-page Power BI report covering executive performance, denials, collections and AR aging.
 
-**Validation evidence:** saved reports document 372/372 data-quality checks, 53/53 financial reconciliation checks and 18/18 headline KPI matches. All data and results are synthetic and are not industry benchmarks.
+**Validation & key insight:** saved reports document 372/372 data-quality checks, 53/53 financial reconciliation checks and 18/18 headline KPI matches; isolated a synthetic run-out distortion in Days in AR (52.60 active vs 328.54 run-out days). All data and results are synthetic and are not industry benchmarks.
 
 <p align="center">
   <a href="https://github.com/Kushankkashyap/US-Healthcare-RCM-Analytics">
@@ -69,7 +69,7 @@ An end-to-end synthetic healthcare analytics project following the revenue cycle
 
 ### 2. [ProfitTrace — E-Commerce Profitability & Returns Intelligence](https://github.com/Kushankkashyap/ProfitTrace)
 
-**SQL Server · Power BI · DAX · Data Quality · Data Modelling**
+**SQL Server · Power BI · DAX · Data Quality · Data Modeling**
 
 A commercial analytics case study focused on where revenue converts into profit—and where discounts, returns and operational issues create leakage.
 
@@ -90,7 +90,7 @@ A commercial analytics case study focused on where revenue converts into profit�
 
 **SQL · MySQL · Python · Power BI**
 
-A subscription analytics case study exploring recurring revenue, customer retention, monetisation and signup-to-paid funnel performance.
+A subscription analytics case study exploring recurring revenue, customer retention, monetization and signup-to-paid funnel performance.
 
 **Project highlights**
 - Customer, subscription and product-event data analysis.
@@ -120,7 +120,7 @@ A subscription analytics case study exploring recurring revenue, customer retent
 
 ## How I Approach an Analytics Problem
 
-**Business question → Understand the process → Inspect and validate data → Analyse with SQL / Python → Define metrics → Model the data → Build dashboards → Communicate business implications**
+**Business question → Understand the process → Inspect and validate data → Analyze with SQL / Python → Define metrics → Model the data → Build dashboards → Communicate business implications**
 
 I aim to make analysis traceable and useful through clear metric definitions, documented assumptions, reproducible steps and insights that can be checked against the underlying data.
 
