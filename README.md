@@ -32,7 +32,7 @@ I enjoy connecting business processes with data: understanding the question, che
 | Area | Skills and tools |
 |---|---|
 | SQL & querying | SQL Server, T-SQL, MySQL, joins, CTEs, subqueries, aggregations and window functions |
-| Business intelligence | Power BI, DAX, Power Query, data modelling, KPI dashboards and Excel |
+| Business intelligence | Power BI, DAX, Power Query, data modeling, KPI dashboards and Excel |
 | Python analytics | Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook and exploratory data analysis |
 | Data platforms | Microsoft SQL Server, SSMS and Snowflake |
 | Data engineering foundations | ETL / ELT concepts, staging, analytical views, data validation and reconciliation |
