@@ -86,24 +86,24 @@ A commercial analytics case study focused on where revenue converts into profit�
 </p>
 <p align="center"><sub>ProfitTrace · Executive Profit Command Center · Open the repository for the full case study.</sub></p>
 
-### 3. [SaaS Revenue & Funnel Analytics](https://github.com/Kushankkashyap/saas-analytics-project)
+### 3. [HR Workforce & People Analytics](https://github.com/Kushankkashyap/HR-People-Analytics-Dashboard)
 
-**SQL · MySQL · Python · Power BI**
+**SQL Server · T-SQL · Power BI · DAX · Workforce Analytics**
 
-A subscription analytics case study exploring recurring revenue, customer retention, monetization and signup-to-paid funnel performance.
+An end-to-end workforce analytics case study for a synthetic healthcare organization (**VeritasCare**, 2,000 employees) covering attrition risk, performance, compensation, diversity and engagement.
 
 **Project highlights**
-- Customer, subscription and product-event data analysis.
-- MRR, ARR, ARPC, logo churn and revenue churn definitions.
-- RAW-to-CLEAN analytical workflow and documented SQL logic.
-- Funnel analysis from signup and trial through activation and paid subscription.
+- Six SQL Server scripts covering table setup, validation, cleaning, analysis, reporting views and stored procedures.
+- Analytical banding for age group, tenure band and salary band before Power BI ingestion.
+- Five-page Power BI report analyzing workforce distribution, attrition drivers, performance, compensation and engagement.
+- Observed ~17.2% overall attrition rate, ~`$83K` average salary, and higher attrition risk in lower-satisfaction segments (synthetic data).
 
 <p align="center">
-  <a href="https://github.com/Kushankkashyap/saas-analytics-project">
-    <img src="https://raw.githubusercontent.com/Kushankkashyap/saas-analytics-project/main/dashboard/screenshots/dashboard_overview.png" alt="SaaS Revenue and Funnel Analytics Dashboard" width="88%">
+  <a href="https://github.com/Kushankkashyap/HR-People-Analytics-Dashboard">
+    <img src="https://raw.githubusercontent.com/Kushankkashyap/HR-People-Analytics-Dashboard/main/Screenshots/02_Attrition_Analysis.png" alt="HR People Analytics — Attrition Analysis Dashboard" width="88%">
   </a>
 </p>
-<p align="center"><sub>SaaS Analytics · Revenue and Funnel Overview · Open the repository for analysis details.</sub></p>
+<p align="center"><sub>HR People Analytics · Attrition Analysis · Open the repository for all five dashboard pages and SQL scripts.</sub></p>
 
 ---
 
@@ -111,7 +111,7 @@ A subscription analytics case study exploring recurring revenue, customer retent
 
 | Project | Focus | Tools |
 |---|---|---|
-| [HR People Analytics](https://github.com/Kushankkashyap/HR-People-Analytics-Dashboard) | Workforce composition, attrition, compensation and performance | SQL Server · Power BI · DAX |
+| [SaaS Revenue & Funnel Analytics](https://github.com/Kushankkashyap/saas-analytics-project) | MRR, ARR, ARPC, logo & revenue churn, signup-to-paid funnel | SQL · MySQL · Python · Power BI |
 | [Insurance Claims & Policy Analytics](https://github.com/Kushankkashyap/Prism-Insurance-PowerBI-Analysis) | Premium, coverage, claims and customer feedback | Power BI · DAX · Excel |
 | [Amazon Sales Performance](https://github.com/Kushankkashyap/Amazon-sales-powerbi) | Sales trends, product mix and regional performance | Power BI · DAX |
 | [Blinkit Store Sales Analysis](https://github.com/Kushankkashyap/Blinkit-Excel-project-) | Retail sales patterns and outlet performance | Excel |
