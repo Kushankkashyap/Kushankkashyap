@@ -54,20 +54,18 @@ An end-to-end synthetic healthcare analytics project following the revenue cycle
 - Structured **33 business tables** across dimensions, facts and a bridge table, representing **4.25M+ synthetic records**.
 - Built Python notebooks for dataset exploration, cleaning, validation, EDA and KPI analysis.
 - Runtime-verified SQL Server 2022 pipeline (33 tables, 80 FKs, 4.25M rows loaded, Q19–Q21 zero mismatches; 21/67 nonclustered indexes built).
-- Created Snowflake RAW, STAGING and ANALYTICS SQL layers.
-- Documented the ERD, data dictionary, KPI definitions, methodology and validation evidence.
-- Designed a four-page Power BI report with **18 DAX measures**, covering executive performance, denials, collections and AR aging. The refined report highlights **$7.11M total write-offs** and **76.0% of positive snapshot AR aged 120+ days**.
+- Created **6 Snowflake SQL scripts** (`RAW`, `STAGING`, `ANALYTICS`) including `STG_CLAIMS` write-off columns (`COPY GRANTS`), `LAG()` monthly denial trend, and payer share window queries.
+- Documented the ERD, data dictionary, KPI definitions, methodology, and validation evidence.
+- Designed a four-page Power BI report (**18 measures**, incl. `$7.11M` Total Write-offs & `76.0%` `% AR 120+`) covering executive performance, denials, collections, and AR aging.
 
-**Validation & key insight:** saved reports document 372/372 data-quality checks, 53/53 financial reconciliation checks and 18/18 headline KPI matches; isolated a synthetic run-out distortion in Days in AR (52.60 active vs 328.54 run-out days). All data and results are synthetic and are not industry benchmarks.
+**Validation & key insight:** saved reports document 372/372 data-quality checks, 53/53 financial reconciliation checks, and 18/18 headline KPI matches. Of `$38.37M` collectible charges, `75.14%` was collected, `18.52%` (`$7.11M`) written off, and `6.34%` (`$2.43M`) remained open in AR; isolated a synthetic run-out distortion in Days in AR (`52.60` active vs `328.54` run-out days). All data and results are synthetic and are not industry benchmarks.
 
 <p align="center">
   <a href="https://github.com/Kushankkashyap/US-Healthcare-RCM-Analytics">
     <img src="https://raw.githubusercontent.com/Kushankkashyap/US-Healthcare-RCM-Analytics/main/powerbi/screenshots/final_2026-12-30/01_executive_overview.jpg" alt="US Healthcare RCM Analytics — Executive Overview" width="88%">
   </a>
 </p>
-<p align="center"><sub>US Healthcare RCM · Final Executive Overview · Open the repository for the full four-page case study, updated Snowflake SQL, KPI definitions and validation evidence.</sub></p>
-
-**Final dashboard pages:** [Executive Overview](https://github.com/Kushankkashyap/US-Healthcare-RCM-Analytics/blob/main/powerbi/screenshots/final_2026-12-30/01_executive_overview.jpg) · [Denial Management](https://github.com/Kushankkashyap/US-Healthcare-RCM-Analytics/blob/main/powerbi/screenshots/final_2026-12-30/02_denial_management.jpg) · [Collections & Payments](https://github.com/Kushankkashyap/US-Healthcare-RCM-Analytics/blob/main/powerbi/screenshots/final_2026-12-30/03_collections_payments.jpg) · [AR Aging](https://github.com/Kushankkashyap/US-Healthcare-RCM-Analytics/blob/main/powerbi/screenshots/final_2026-12-30/04_ar_aging.jpg)
+<p align="center"><sub>US Healthcare RCM · Executive Overview · Open the repository for all four dashboard previews and implementation details.</sub></p>
 
 ### 2. [ProfitTrace — E-Commerce Profitability & Returns Intelligence](https://github.com/Kushankkashyap/ProfitTrace)
 
