@@ -6,7 +6,7 @@
 
 ### Data Analyst · Business Analyst · BI Analyst
 
-**Turning business and operational data into reliable KPIs, clear dashboards, and actionable insights.**
+**Turning business and operational data into reliable KPIs, clear dashboards, and clear takeaways.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-132234?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kushankkashyap.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kushankkashyap/)
@@ -44,7 +44,7 @@ I enjoy connecting business processes with data: understanding the question, che
 
 ## Featured Projects
 
-### 1. [US Healthcare RCM Analytics](https://github.com/Kushankkashyap/US-Healthcare-RCM-Analytics) — Flagship Project
+### 1. [US Healthcare RCM Analytics](https://github.com/Kushankkashyap/US-Healthcare-RCM-Analytics): Flagship Project
 
 **Python · Pandas · SQL Server · T-SQL · Snowflake · Power BI · DAX**
 
@@ -62,16 +62,16 @@ An end-to-end synthetic healthcare analytics project following the revenue cycle
 
 <p align="center">
   <a href="https://github.com/Kushankkashyap/US-Healthcare-RCM-Analytics">
-    <img src="https://raw.githubusercontent.com/Kushankkashyap/US-Healthcare-RCM-Analytics/main/powerbi/screenshots/final_2026-12-30/01_executive_overview.jpg" alt="US Healthcare RCM Analytics — Executive Overview" width="88%">
+    <img src="https://raw.githubusercontent.com/Kushankkashyap/US-Healthcare-RCM-Analytics/main/powerbi/screenshots/final_2026-12-30/01_executive_overview.jpg" alt="US Healthcare RCM Analytics - Executive Overview" width="88%">
   </a>
 </p>
 <p align="center"><sub>US Healthcare RCM · Executive Overview · Open the repository for all four dashboard previews and implementation details.</sub></p>
 
-### 2. [ProfitTrace — E-Commerce Profitability & Returns Intelligence](https://github.com/Kushankkashyap/ProfitTrace)
+### 2. [ProfitTrace: E-Commerce Profitability & Returns Intelligence](https://github.com/Kushankkashyap/ProfitTrace)
 
 **SQL Server · Power BI · DAX · Data Quality · Data Modeling**
 
-A commercial analytics case study focused on where revenue converts into profit—and where discounts, returns and operational issues create leakage.
+A commercial analytics case study focused on where revenue converts into profit, and where discounts, returns and operational issues create leakage.
 
 **Project highlights**
 - SQL workflow for data validation, cleaning, financial calculations and analytical views.
@@ -81,7 +81,7 @@ A commercial analytics case study focused on where revenue converts into profit�
 
 <p align="center">
   <a href="https://github.com/Kushankkashyap/ProfitTrace">
-    <img src="https://raw.githubusercontent.com/Kushankkashyap/ProfitTrace/main/screenshots/executive_profit_command_center.png" alt="ProfitTrace — Executive Profitability Dashboard" width="88%">
+    <img src="https://raw.githubusercontent.com/Kushankkashyap/ProfitTrace/main/screenshots/executive_profit_command_center.png" alt="ProfitTrace - Executive Profitability Dashboard" width="88%">
   </a>
 </p>
 <p align="center"><sub>ProfitTrace · Executive Profit Command Center · Open the repository for the full case study.</sub></p>
@@ -100,7 +100,7 @@ An end-to-end workforce analytics case study for a synthetic healthcare organiza
 
 <p align="center">
   <a href="https://github.com/Kushankkashyap/HR-People-Analytics-Dashboard">
-    <img src="https://raw.githubusercontent.com/Kushankkashyap/HR-People-Analytics-Dashboard/main/Screenshots/02_Attrition_Analysis.png" alt="HR People Analytics — Attrition Analysis Dashboard" width="88%">
+    <img src="https://raw.githubusercontent.com/Kushankkashyap/HR-People-Analytics-Dashboard/main/Screenshots/02_Attrition_Analysis.png" alt="HR People Analytics - Attrition Analysis Dashboard" width="88%">
   </a>
 </p>
 <p align="center"><sub>HR People Analytics · Attrition Analysis · Open the repository for all five dashboard pages and SQL scripts.</sub></p>
